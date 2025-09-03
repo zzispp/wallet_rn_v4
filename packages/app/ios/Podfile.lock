@@ -622,11 +622,11 @@ PODS:
     - React-Core
   - RNSVG (13.9.0):
     - React-Core
-  - RNZipArchive (6.0.9):
+  - RNZipArchive (6.1.2):
     - React-Core
-    - RNZipArchive/Core (= 6.0.9)
+    - RNZipArchive/Core (= 6.1.2)
     - SSZipArchive (~> 2.2)
-  - RNZipArchive/Core (6.0.9):
+  - RNZipArchive/Core (6.1.2):
     - React-Core
     - SSZipArchive (~> 2.2)
   - SDWebImage (5.11.1):
@@ -1105,7 +1105,7 @@ SPEC CHECKSUMS:
   RNScreens: 4ff3bbcbc50751821952382c820df2e4394b2879
   RNShare: 128220f40b8d6bcd7217fa19ede9eeb273f1d5d8
   RNSVG: 67c430ac7a54043cac37f6bd7bc94f8e22d8a64a
-  RNZipArchive: d95c444c889e66b01b17a10f58901101182b772b
+  RNZipArchive: 7cbfe98483376e81276202d454a658d3c5ae05be
   SDWebImage: a7f831e1a65eb5e285e3fb046a23fcfbf08e696d
   SDWebImageWebPCoder: 908b83b6adda48effe7667cd2b7f78c897e5111d
   SSZipArchive: fe6a26b2a54d5a0890f2567b5cc6de5caa600aef

@@ -30676,13 +30676,23 @@ __metadata:
   languageName: node
   linkType: hard
 
-"react-native-zip-archive@npm:^6.0.9":
-  version: 6.0.9
-  resolution: "react-native-zip-archive@npm:6.0.9"
+"react-native-zip-archive@npm:6.1.2":
+  version: 6.1.2
+  resolution: "react-native-zip-archive@npm:6.1.2"
   peerDependencies:
     react: ">=16.8.6"
     react-native: ">=0.60.0"
-  checksum: 96c83864a596fcd8a82f55a01fa5e97822c9e80c7cf55de6b011a27cc436fbf58371207cb61c63b19dbd22b852ee62b95935358b4b9a73686695133dffdcfe27
+  checksum: 2a7a594ef678cc45aa9548d46413cb9cdc5bf5d6cd8cb9ed47b8e51d0418f033874c85000dd8934516953beac350c038f98699b13ff00c8fb6432ea044bca23d
+  languageName: node
+  linkType: hard
+
+"react-native-zip-archive@patch:react-native-zip-archive@npm%3A6.1.2#./.yarn/patches/react-native-zip-archive-npm-6.1.2-ae3545b671.patch::locator=%40onekeyhq%2Fapp-monorepo%40workspace%3A.":
+  version: 6.1.2
+  resolution: "react-native-zip-archive@patch:react-native-zip-archive@npm%3A6.1.2#./.yarn/patches/react-native-zip-archive-npm-6.1.2-ae3545b671.patch::version=6.1.2&hash=544d04&locator=%40onekeyhq%2Fapp-monorepo%40workspace%3A."
+  peerDependencies:
+    react: ">=16.8.6"
+    react-native: ">=0.60.0"
+  checksum: 365fb2a35f4b192d9172f6034c659c0cd53613e8caf7768514b45d37bceca71d3ec9edd085005490917d096cd561906bb3a935378d7e08ea3392e0a841a0ed15
   languageName: node
   linkType: hard
 
